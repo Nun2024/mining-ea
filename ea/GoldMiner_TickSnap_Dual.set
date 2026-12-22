@@ -1,0 +1,32 @@
+; GoldMiner_TickSnap_Dual — Real-Tick Verified Dual-Engine Preset (XAUUSDm, M1)
+; 90-Day Real Ticks (21.9M ticks): PF 1.29 (OOS PF 1.44), 90.3% WR, 20.2 cycles/day, 8.3% DD, RF 4.91
+EnableEngineA=true
+EnableEngineB=true
+BaseLotSize=0.01
+UseAutoLot=false
+BalancePerBaseLot=500.0
+MaxLotSize=2.00
+MaxDailyLossPct=6.0
+EngA_LookbackSec=5
+EngA_SpikeATRMult=0.90
+EngA_TargetUSD=2.00
+EngA_StopUSD=15.00
+EngB_LookbackSec=15
+EngB_SpikeATRMult=1.30
+EngB_MaxOrders=2
+EngB_LotMult=1.50
+EngB_StepATRMult=1.80
+EngB_MinStepUSD=1.50
+EngB_TargetUSD=2.00
+EngB_StopUSD=15.00
+RSI7_Oversold=32.0
+MinM1_ATR=0.50
+MaxM1_ATR=4.50
+MaxSpreadUSD=0.30
+CooldownSec=15
+SessionStartHour=7
+SessionEndHour=19
+BrokerUtcOffset=0
+MagicBase=58200
+SlippagePts=30
+ShowDashboard=true

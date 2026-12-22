@@ -1,0 +1,22 @@
+# Large MT5 real-tick datasets & Numba caches (re-generate via scripts/download_ticks.py)
+data/*.parquet
+data/*.npz
+data/*.csv
+data/*.bin
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Compile & runtime logs
+results/*.log
+*.log
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
