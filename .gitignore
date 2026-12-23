@@ -11,8 +11,12 @@ __pycache__/
 venv/
 .pytest_cache/
 
-# Compile & runtime logs
+# Compile, tester & large MT5 HTML report outputs (25-50 MB each)
 results/*.log
+results/*.htm
+results/*.html
+results/*.ini
+results/*.png
 *.log
 
 # OS / Editor junk
